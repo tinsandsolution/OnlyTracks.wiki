@@ -15,6 +15,8 @@ Music Player (?) is required for this app and not considered a feature
 
 # API Routes
 
+(add here_
+
 # Database Schema
 ![](https://github.com/tinsandsolution/OnlyTracks/blob/main/OnlyTracks.png)
 
