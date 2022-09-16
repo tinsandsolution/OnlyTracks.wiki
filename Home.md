@@ -23,11 +23,19 @@ Music Player (?) is required for this app and not considered a feature
 `
 {
      session: {}
+
           user : {}
+
           songs : {
+
               song1 : {
+
                  comments: {}
+
 		}
+
 	}
+
  }
+
 `
