@@ -16,5 +16,18 @@ Music Player (?) is required for this app and not considered a feature
 # API Routes
 
 # Database Schema
+![](https://github.com/tinsandsolution/OnlyTracks/blob/main/OnlyTracks.png)
 
 # State 
+
+`	
+ {
+	session: {}
+	user : {}
+	songs : {
+		song1 : {
+		
+			comments: {}
+		}
+	}
+ }`
