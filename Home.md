@@ -20,10 +20,10 @@ Music Player (?) is required for this app and not considered a feature
 
 # State 
 
-`
+```
 {
-     session: {}`
-`
+     session: {}
+
           user : {}
 
           songs : {
@@ -38,4 +38,4 @@ Music Player (?) is required for this app and not considered a feature
 
  }
 
-`
+```
