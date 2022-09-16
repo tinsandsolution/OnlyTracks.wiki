@@ -10,3 +10,5 @@ Music Player (?) is required for this app and not considered a feature
 ## Songs
 
 ## Comments
+
+## Music Player With Continuous Play (Not really a feature)
