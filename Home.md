@@ -9,9 +9,15 @@ Music Player (?) is required for this app and not considered a feature
 
 ## Songs
 
+(add details here)
+
 ## Comments
 
+(add details here)
+
 ## Music Player With Continuous Play (Not really a feature)
+
+(add details here)
 
 # API Routes
 
@@ -20,7 +26,7 @@ Music Player (?) is required for this app and not considered a feature
 # Database Schema
 ![](https://github.com/tinsandsolution/OnlyTracks/blob/main/OnlyTracks.png)
 
-# State 
+# Redux Store Shape
 
 ```
 {
