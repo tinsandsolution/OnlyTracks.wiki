@@ -30,18 +30,18 @@ Music Player (?) is required for this app and not considered a feature
 
 ```
 {
-     session: {
+    session: {
               user : {}
               }
           
 
-          songs : {
+	songs : {
 
-              song1 : {
+	  song1 : {
 
-                 comments: {}
+		 comments: {}
 
-		}
+	}
 
 
  }
