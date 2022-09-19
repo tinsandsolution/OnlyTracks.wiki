@@ -30,9 +30,10 @@ Music Player (?) is required for this app and not considered a feature
 
 ```
 {
-     session: {}
-
-          user : {}
+     session: {
+              user : {}
+              }
+          
 
           songs : {
 
@@ -42,7 +43,6 @@ Music Player (?) is required for this app and not considered a feature
 
 		}
 
-	}
 
  }
 
