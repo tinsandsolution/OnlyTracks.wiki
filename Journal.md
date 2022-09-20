@@ -49,3 +49,9 @@ Questions to ask the TA: Do I need firstname and lastname or....
 
 I really need to learn to recognize when I spend too long on one feature.
 
+Anyway, so here's what I want to do today.
+
+Finish the CRUD for the first feature (pretty easy)
+Finish the landing page with the CSS
+Add seed data
+Implement the player
