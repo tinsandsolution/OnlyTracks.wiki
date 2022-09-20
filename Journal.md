@@ -51,7 +51,7 @@ I really need to learn to recognize when I spend too long on one feature.
 
 Anyway, so here's what I want to do today.
 
-Finish the CRUD for the first feature (pretty easy)
-Finish the landing page with the CSS
-Add seed data
-Implement the player
+1. Finish the CRUD for the first feature (pretty easy)
+2. Finish the landing page with the CSS
+3. Add seed data
+4. Implement the player
