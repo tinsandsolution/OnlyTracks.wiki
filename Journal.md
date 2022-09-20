@@ -1,4 +1,4 @@
-2022-09-19
+#2022-09-19
 
 The basic functions are... there. But I still have to figure out how to format them.
 
@@ -44,3 +44,8 @@ Here's the order:
 7. But you also have to add validations. And those are a bummer
 
 Questions to ask the TA: Do I need firstname and lastname or....
+
+#2022-09-20
+
+I really need to learn to recognize when I spend too long on one feature.
+
