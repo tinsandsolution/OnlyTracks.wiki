@@ -1,4 +1,4 @@
-#2022-09-19
+# 2022-09-19
 
 The basic functions are... there. But I still have to figure out how to format them.
 
@@ -45,7 +45,7 @@ Here's the order:
 
 Questions to ask the TA: Do I need firstname and lastname or....
 
-#2022-09-20
+# 2022-09-20
 
 I really need to learn to recognize when I spend too long on one feature.
 
@@ -55,3 +55,19 @@ Anyway, so here's what I want to do today.
 2. Finish the landing page with the CSS
 3. Add seed data
 4. Implement the player
+
+# 2022-09-21
+
+Hm, I need to add more seed data and clear out the garbage seed data for music.
+
+I should probably add like, 5-6 artists with appropriate seed data for them.
+
+Almost done with the CRUD. Just need to troubleshoot the Create, and add validations so it can redirect instead of leaving it blank.
+
+Also do the read, which likely has a modal.
+
+And have a delete button on that read thing. So Song Read-Delete Modal.
+
+When I have the CRD for comments down, then I should probably figure out how to get the dropdowns to work. Or, I can just create a logout button.
+
+Do I need a get songs of the current user?
