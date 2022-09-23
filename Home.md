@@ -9,15 +9,20 @@ Music Player (?) is required for this app and not considered a feature
 
 ## Songs
 
-(add details here)
+- Create
+
+- Read
+
+- Update
+
+- Delete
 
 ## Comments
 
-(add details here)
+Create, read, and delete 
 
 ## Music Player With Continuous Play (Not really a feature)
 
-(add details here)
 
 # API Routes
 
@@ -42,6 +47,9 @@ Music Player (?) is required for this app and not considered a feature
 		 comments: {}
 
 	}
+        comments: {
+          
+        }
 
 
  }
